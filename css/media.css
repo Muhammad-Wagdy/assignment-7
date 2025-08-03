@@ -1,0 +1,79 @@
+@media screen and (max-width:991px){
+  .parent{
+    grid-template-columns: 1fr 1fr 1fr 25%;
+    grid-template-rows: auto 1fr 1fr 1fr auto auto auto auto;
+    grid-template-areas:
+      "labs labs labs labs"
+      "iphone iphone iphone iphone"
+      "keyboard keyboard gaming gaming"
+      "imac imac imac imac"
+      "twitter twitter icloud icloud"
+      "ux ux icloud icloud"
+      "popular popular popular popular"
+      "tv tv tv tv"
+      ;
+}
+  .labs{
+    padding-block: 50px;
+  }
+  .popular{
+    padding-block: 30px;
+  }
+}
+@media screen and (max-width:479px){
+  .parent{
+    grid-template-rows: auto auto auto auto auto auto auto auto auto auto;
+    grid-template-areas:
+      "labs labs labs labs"
+      "iphone iphone iphone iphone"
+      "keyboard keyboard keyboard keyboard"
+      "gaming gaming gaming gaming"
+      "imac imac imac imac"
+      "twitter twitter twitter twitter"
+      "ux ux ux ux "
+      "icloud icloud icloud icloud"
+      "popular popular popular popular"
+      "tv tv tv tv"
+    ;
+  }
+  .parent > div{
+    flex-direction: column;
+  }
+  .iphone .iphone-content{
+    width: 90%;
+    padding-top: 50px;
+  }
+  .keyboard{
+    padding-block: 40px;
+  }
+  .gaming{
+    padding-block: 30px;
+  }
+  .imac{
+    padding-bottom: 50px;
+  }
+  .imac .left{
+    width: 100%;
+    margin-bottom: 35px;
+    max-width: none;
+  }
+  .imac .left .image{
+    left: -115%;
+    margin-top: 0;
+  }
+  .imac .left .image img{
+    width: 80%;
+  }
+  .imac .right{
+    width: 100%;
+  }
+  .ux .best{
+    left: 10px;
+  }
+  .tv{
+    padding-bottom: 30px;
+  }
+  .tv h3{
+    width: 90%;
+  }
+}

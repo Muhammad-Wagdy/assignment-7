@@ -1,0 +1,398 @@
+*,
+*::after,
+*:before{
+  margin: 0;padding: 0;box-sizing: border-box;
+}
+/* variables */
+:root{
+  --gray-color:#9FA3A7;
+  --light-color:#FFFBFB;
+}
+/* global styling */
+body{
+  font-family: "Open Sans", sans-serif;
+  color: #333;
+}
+h1,h2,h3,h4,h5,h6{
+  font-family: "Arvo",serif;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+h3{
+  font-size: 1.375rem;
+  line-height: 32px;
+  font-weight: 400;
+}
+img{
+  max-width: 100%;
+  display: block;
+}
+span{
+  color:var(--gray-color) ;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 20px;
+}
+p{
+  color: var(--gray-color);
+  line-height: 26px;
+  font-size: 0.875rem;
+}
+a{
+  display: inline-block;
+  font-size: 0.75rem;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  line-height: 26px;
+  margin-top:  20px;
+}
+i{
+  font-size: 10px;
+  vertical-align: middle;
+}
+/* end global styling */
+.parent{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; 
+  grid-template-rows: 1fr 1fr 1fr 0.5fr; 
+  gap: 0px 0px; 
+  grid-template-areas:
+    "iphone iphone labs labs"
+    "keyboard imac imac icloud"
+    "gaming ux ux icloud"
+    "twitter popular tv tv"
+  ;
+}
+/* ===========================================*/
+.iphone{
+  grid-area: iphone;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-inline: 4%;
+}
+.iphone .iphone-content{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  width: 32%;
+}
+.iphone .iphone-content h3{
+  font-weight: 400;
+}
+.iphone .image img{
+  width: 249px;
+  margin-top: 60px;
+}
+/* ========================================= */
+.labs{
+  background-color: #F7F8F9;
+  grid-area: labs;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.labs .lab-content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.labs .lab-content h1{
+  max-width: 550px;
+  font-size: 3rem;
+  line-height: 60px;
+  font-weight: 400  ;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+.labs .lab-content a{
+  color: #27B9C2;
+  text-decoration: underline;
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+/* ======================================= */
+.keyboard{
+  background-color: #F05638 ;
+  grid-area: keyboard;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.keyboard img{
+  width: 319px;
+}
+.keyboard h3{
+  color: var(--light-color);
+  margin-top: 10px;
+  margin-bottom: 0;
+  max-width: 230px;
+  font-weight: 400;
+}
+.keyboard a{
+  color: #FFC80A;
+}
+/* ======================================= */
+.imac{
+  grid-area: imac;
+  display: flex;
+  justify-content: space-around;
+  overflow: hidden;
+  padding-top: 60px;
+  padding-inline: 4%;
+}
+.imac .left{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 50%;
+  max-width: 180px;
+}
+.imac .left .image{
+  width: 250%;
+  position: relative;
+  left: -290px;
+}
+.imac .left .image img{
+  margin-top: 20px;
+  width: 450px;
+}
+
+.imac .right{
+  width: 40%;
+}
+.imac .right a{
+  color: #27B9C2;
+}
+/* ======================================== */
+.icloud{
+  grid-area: icloud;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #8F76BC;
+  color: white;
+  padding: 30px 5% 70px;
+  overflow: hidden;
+}
+.icloud .top{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:center;
+  width: 370px;
+  height: 370px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+  background-color: #8166B0;
+  margin-bottom: 30px;
+}
+.icloud .top span{
+  color: white;
+  font-family: "open sans",sans-serif;
+  line-height:23px;
+  font-size: 10px;
+  font-weight: 700;
+  background-image: url(../images/imgi_12_5bc2f42d5a5ed9663e707e7d_Shape.png);
+  background-repeat: no-repeat;
+  background-size: 13px;
+  background-position: 11px 50%;
+  background-color: #8B72B6;
+  padding: 2px 13px 1px 30px;
+  border-radius: 50px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  -ms-border-radius: 50px;
+  -o-border-radius: 50px;
+}
+.icloud .top .image{
+  margin-top: 20px;
+}
+.icloud .top .image img{
+  width: 230px;
+  vertical-align: middle;
+}
+.icloud .top{
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 2px;
+}
+.icloud .bottom h2{
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  margin: 0;
+}
+.icloud .bottom p{
+  color: white;
+  margin-top: 10px;
+  padding-inline: 30px;
+}
+.icloud .bottom a{
+  margin-top: 30px;
+  background-color: #FFC80A;
+  color: black;
+  padding: 15px 25px;
+  border-radius:40px;
+  -webkit-border-radius:40px;
+  -moz-border-radius:40px;
+  -ms-border-radius:40px;
+  -o-border-radius:40px;
+}
+/* ======================================== */
+.gaming{
+  background-color: #f7f8f9;
+  grid-area: gaming;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.gaming .image{
+  position: relative;
+  left: -7%;
+}
+.gaming .image img{
+  width: 250px;
+}
+.gaming a{
+  color: #27B9C2;
+}
+/* ======================================== */
+.ux{
+  background-color: #93B6B7;
+  background-image: url(../images/imgi_13_5bc2f42d5a5ed97dab707e7e_UX.png);
+  background-size: 80%;
+  background-repeat: no-repeat;
+  background-position: 50% 100%;
+  grid-area:ux;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  position: relative;
+  color: white;
+}
+.ux .best{
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  background-color: #FA684F;
+  padding: 5px 10px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+.ux h6{
+  font-family: "Open Sans", sans-serif;
+  margin: 0;
+  font-size: 8px;
+  font-weight: 400;
+  letter-spacing:2px;
+}
+.ux h3{
+  display: block;
+  max-width: 280px;
+  margin: auto;
+  padding-block: 31px;
+  font-weight: 700;
+}
+.ux .image{
+  position: relative;
+  left: -7%;
+  width: 
+  90%;
+}
+/* ======================================== */
+.twitter{
+  background-color: #38D5F4;
+  color: white;
+  grid-area:twitter;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.twitter .twitter-content{
+  background-color: #35CFED;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 240px;
+  height: 240px;
+  padding-inline: 35px;
+  border-radius: 50%;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  -ms-border-radius: 50%;
+  -o-border-radius: 50%;
+}
+.twitter img{
+  width: 44px;
+}
+/* ======================================== */
+.popular{
+  grid-area:popular;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center ;
+}
+.popular .better{
+  background-color: #7BC424;
+  color: white;
+  padding-inline: 10px;
+  border-radius: 5px;
+  font-size: 8px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+.popular h3{
+  width: 70%;
+  text-align: center;
+}
+/* ======================================== */
+.tv{
+  background-color: #2C2C2C;
+  color: white;
+  grid-area:tv;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding-inline: 5%;
+  overflow: hidden;
+}
+.tv .image{
+  position: relative;
+  left: -15%;  
+}
+.tv .image img{
+  width: 270px;
+}
+.tv h3{
+  width:34%;
+}
+/* ======================================== */
